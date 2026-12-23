@@ -6,6 +6,9 @@ android:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-dag?channel=nightly&platform=mobile
     spellerPath: dag.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-dag
+    proofingTag: dag
   primary:
     layers:
       default: |
@@ -32,6 +35,9 @@ iOS:
   config:
     spellerPackageKey: https://pahkat.uit.no/main/packages/speller-dag?channel=nightly&platform=mobile
     spellerPath: dag.bhfst
+    # These replace the two lines above, which only older versions of kbdgen read.
+    proofingPackage: main/proofing-dag
+    proofingTag: dag
   primary:
     layers:
       default: |
